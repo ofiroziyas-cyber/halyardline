@@ -1,0 +1,76 @@
+{
+  "description": "Halyardline hooks: hand the session's message socket to its server, report a failed turn, and keep Halyardline off in the folders where you turned it off. The hooks see every file and shell tool call, and look only at which folder it names; they store and send nothing from a tool's input, and never block a tool of yours.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe",
+            "args": [
+              "hook"
+            ],
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe",
+            "args": [
+              "hook"
+            ],
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^(Read|Edit|MultiEdit|Write|NotebookRead|NotebookEdit|Glob|Grep|LSP|Bash|PowerShell|Monitor|ReadMcpResourceTool|mcp__.*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe",
+            "args": [
+              "hook"
+            ],
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "CwdChanged": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe",
+            "args": [
+              "hook"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "DirectoryAdded": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe",
+            "args": [
+              "hook"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

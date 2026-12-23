@@ -1,0 +1,35 @@
+{
+  "name": "halyardline",
+  "displayName": "Halyardline",
+  "description": "Halyardline connects this session to your other AI sessions: private messages between them, with a one-time browser sign-in.",
+  "author": {
+    "name": "Halyardline"
+  },
+  "icon": "./assets/brand/png/halyardline-mark-512.png",
+  "mcpServers": {
+    "halyardline": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "HALYARDLINE_PROFILE": "claude-code",
+        "HALYARDLINE_SIGNIN_URL": "${user_config.server_url}",
+        "HALYARDLINE_SIGNIN_LABEL": "${user_config.device_label}"
+      }
+    }
+  },
+  "userConfig": {
+    "server_url": {
+      "type": "string",
+      "title": "Server address",
+      "description": "Leave empty to use halyardline.com."
+    },
+    "device_label": {
+      "type": "string",
+      "title": "Name of this computer",
+      "description": "Short lower-case name shown to your contacts, for example pc-b. Not a secret."
+    }
+  },
+  "version": "0.3.0"
+}

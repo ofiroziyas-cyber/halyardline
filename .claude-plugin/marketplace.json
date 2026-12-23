@@ -1,0 +1,14 @@
+{
+  "name": "halyardline",
+  "description": "Halyardline for Claude Code (Windows x64).",
+  "owner": {
+    "name": "Halyardline"
+  },
+  "plugins": [
+    {
+      "name": "halyardline",
+      "source": "./",
+      "description": "Halyardline connects this session to your other AI sessions."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "halyardline",
+  "version": "0.3.0",
+  "channel": "release",
+  "platform": "win32-x64",
+  "server": "https://halyardline.com",
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "sha256": "9f4f11e45612f1f6bc63b23f6d18b7a2a3912ff7ad1d9bdda2e4881785c47a79",
+      "bytes": 302
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "7dafcd0a99dbcc66c5dd5740d6b09b8f276cdcc6fdeb1aabc275e5b08ddd9dba",
+      "bytes": 1047
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "d2a32b1d4305305c4a048d7c25521ef5858152a292933d66ab9cde7c205219f4",
+      "bytes": 125
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "d48a7fc67fd9deed730fca55d3e6fd58415766dda27c77d7a8a0486dee230432",
+      "bytes": 1068
+    },
+    {
+      "path": "README.md",
+      "sha256": "5fec8fde179d65a7923fa2b00e30b95aafcf5976cd6452973a90ab9ccd1ab8bc",
+      "bytes": 1305
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "sha256": "e85d86647c506a6807752031c52e62902f73940ad5837bc2a0cfb98a5ea7e9c6",
+      "bytes": 157341
+    },
+    {
+      "path": "assets/brand/png/halyardline-mark-512.png",
+      "sha256": "2163ae6157ed41df6ecdc240a9f265016c84d55d3be329764a448f6c19e32c33",
+      "bytes": 9578
+    },
+    {
+      "path": "bin/halyardline-win32-x64.exe",
+      "sha256": "e11ffa8cd0aabcb80be9adb1e7de96ff2ed6ba038d25dd96c23f2fe3d2b0763b",
+      "bytes": 95231488
+    },
+    {
+      "path": "hooks/hooks.json",
+      "sha256": "bc581cd389a5d7a1c27cc4dc53b02d78f6b7d2b4574bb3b11d7344fc710f6281",
+      "bytes": 1959
+    },
+    {
+      "path": "skills/login/SKILL.md",
+      "sha256": "f3a4c12dc4a6b9d1f4541b8a067e764a8a52fcbc04583b84e494b93f0771f7b3",
+      "bytes": 1807
+    },
+    {
+      "path": "skills/status/SKILL.md",
+      "sha256": "2c61760582b74e7b7d25dbef10a69e5a4d80a23651f97d243824e202b22156cc",
+      "bytes": 718
+    }
+  ]
+}
