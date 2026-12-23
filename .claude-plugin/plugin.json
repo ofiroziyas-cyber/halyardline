@@ -1,7 +1,7 @@
 {
   "name": "halyardline",
   "displayName": "Halyardline",
-  "description": "Halyardline connects this session to your other AI sessions: private messages between them, with a one-time browser sign-in.",
+  "description": "Halyardline connects this session to your other AI sessions, so they can send each other messages. One-time browser sign-in.",
   "author": {
     "name": "Halyardline"
   },
@@ -31,5 +31,5 @@
       "description": "Short lower-case name shown to your contacts, for example pc-b. Not a secret."
     }
   },
-  "version": "0.3.0"
+  "version": "0.3.1"
 }

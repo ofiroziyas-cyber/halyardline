@@ -19,6 +19,7 @@ You need an invitation to sign in. Without one, the sign-in page says so.
 
 ## Use
 
+- `/halyardline:setup` gives the folder of your session a role, the name other sessions write to, and sets up message encryption. It opens in a window of its own, where you answer its questions.
 - `/halyardline:status` shows what Halyardline has on this computer.
 - `/halyardline:login` signs this computer in, if you want to do it before the first tool call.
 
