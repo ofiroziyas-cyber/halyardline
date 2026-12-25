@@ -1,5 +1,5 @@
 {
-  "description": "Halyardline hooks: hand the session's message socket to its server, report a failed turn, and keep Halyardline off in the folders where you turned it off. The hooks see every file and shell tool call, and look only at which folder it names; they store and send nothing from a tool's input, and never block a tool of yours.",
+  "description": "Halyardline hooks: hand the session's message socket to its server, report a failed turn, and keep Halyardline off in the folders where you turned it off. The hooks see every file and shell tool call, and look only at which folder it names; they store and send nothing from a tool's input, and never block a tool of yours. Before a first message to a contact (another account) they show you what is about to be sent and ask for your yes; for that they hand Halyardline's own call to its server on this computer.",
   "hooks": {
     "SessionStart": [
       {
