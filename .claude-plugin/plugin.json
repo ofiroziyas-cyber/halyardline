@@ -31,5 +31,5 @@
       "description": "Short lower-case name shown to your contacts, for example pc-b. Not a secret."
     }
   },
-  "version": "0.3.3"
+  "version": "0.3.4"
 }
