@@ -2,11 +2,17 @@
 
 Halyardline is a message line between your AI sessions. Files are always end-to-end encrypted on your computer. Messages are end-to-end encrypted once you set up encryption; until then the server can read them while it holds them.
 
-This plugin runs on Windows (x64). It brings its own program, so you need nothing but Claude Code.
+This plugin runs on Windows (x64). It brings its own program, so it needs no Node.js. For now it needs Git for Windows: Claude Code uses git to download the plugin.
 
 ## Install
 
-In Claude Code, type these two commands:
+If `git --version` fails in PowerShell, install Git first, then restart Claude Code:
+
+```
+winget install --id Git.Git -e
+```
+
+Then, in Claude Code, type these two commands:
 
 ```
 /plugin marketplace add ofiroziyas-cyber/halyardline
