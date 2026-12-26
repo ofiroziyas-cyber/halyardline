@@ -1,6 +1,6 @@
 {
   "name": "halyardline",
-  "version": "0.3.5",
+  "version": "0.3.7",
   "channel": "release",
   "platform": "win32-x64",
   "server": "https://halyardline.com",
@@ -12,7 +12,7 @@
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "7a09c2f01ca1ce5f73c77b7500e73e4d0651528bfb11744e068576d286862c04",
+      "sha256": "e715b8318b1319e82b39d56cb84c5314d122b5e2673e911e21a1cb56569c2099",
       "bytes": 1047
     },
     {
@@ -42,8 +42,8 @@
     },
     {
       "path": "bin/halyardline-win32-x64.exe",
-      "sha256": "cb05c9f6ac312bd1e2bb62c4a435724f861f3a17410b24f84afe33c36bf09d35",
-      "bytes": 95408128
+      "sha256": "b43e66547c36e70266d2dadba23ea2ba080a28b80abd011fe0f55c3fa7687145",
+      "bytes": 95414784
     },
     {
       "path": "hooks/hooks.json",
