@@ -11,13 +11,15 @@ Setup runs in a window of its own. The questions, the passphrase and the passkey
 suggest an answer as if it were theirs, and never ask them to copy a passphrase or anything else from that window into this conversation.
 
 1. Run `"${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe" status` and read who is signed in on this computer.
-2. Ask the person what the role of this folder should be called: small letters, digits and hyphens, starting with a letter, for example `writer`.
-   Other sessions write to it by that name. Use only a name of exactly that shape; anything else, ask again. With no wish of theirs, leave `--role` out
-   and say that the name is then the computer's name.
+2. Do not ask for a role name. The role of this folder is named after the computer. Only when the person already named one in their own words, and it
+   is small letters, digits and hyphens starting with a letter (for example `writer`), pass it as `--role <name>`; otherwise leave `--role` out.
+   Tell the person in one line that the role gets the computer's name (or the name they gave), that the window shows it, and that other sessions write to
+   it by that name.
 3. Settings of this plugin: server address `${user_config.server_url}`, computer name `${user_config.device_label}`.
    A value that is empty or still looks like a placeholder is not set, which is normal. Never ask for an address and never make one up.
 4. Run this, with the folder this session was started in:
-   `"${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe" cli setup --no-install --window --folder "<folder>" --role <name>`
+   `"${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe" cli setup --no-install --window --folder "<folder>"`
+   Add `--role <name>` only when the person named the role in their own words (step 2), never a name of your own or the placeholder.
    Add `--url <server address>` and `--label <computer name>` only when those settings are set. Never leave `--window` out: without it setup needs a
    terminal, which this session does not have. If it says the folder is too wide, tell the person to start a session in the folder of one project.
 5. Tell the person that a window opened and what it does: it first shows the server and the data folder it is about to use, and asks for a y when one of

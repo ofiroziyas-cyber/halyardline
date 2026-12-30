@@ -1,6 +1,6 @@
 {
   "name": "halyardline",
-  "version": "0.3.9",
+  "version": "0.3.10",
   "channel": "release",
   "platform": "win32-x64",
   "server": "https://halyardline.com",
@@ -12,8 +12,8 @@
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "2396c63741f770f8707addc3761a7e4008f6307d67a101aaf08225d14647a6b6",
-      "bytes": 1047
+      "sha256": "21969135a3789003ac71e9fa93baf30e7bffd8fb38c9ca1d7a7ffe005d11480d",
+      "bytes": 1048
     },
     {
       "path": ".gitattributes",
@@ -42,8 +42,8 @@
     },
     {
       "path": "bin/halyardline-win32-x64.exe",
-      "sha256": "38514fb9c8c3d35e96d51a4544ac4f4da361591ba48f756a05796dd7dd26addc",
-      "bytes": 95421440
+      "sha256": "a8a36615dc70d8eda1bb433163801bb5186d179c7ddc3dd722e4ad18ec5eedf3",
+      "bytes": 95425536
     },
     {
       "path": "hooks/hooks.json",
@@ -57,8 +57,8 @@
     },
     {
       "path": "skills/setup/SKILL.md",
-      "sha256": "1b653c92db92673a34482518d726bab69aed685ce5c801161dfbef7cd9faa1f4",
-      "bytes": 3366
+      "sha256": "0321d30fd10fafb559561db1746d87dda485a11e8dc76d3d24224fd84b4f6652",
+      "bytes": 3602
     },
     {
       "path": "skills/status/SKILL.md",
