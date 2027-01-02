@@ -27,8 +27,9 @@ suggest an answer as if it were theirs, and never ask them to copy a passphrase 
    and show the example folder that message gives.
 5. Tell the person that a window opened and what it does: it first shows the server and the data folder it is about to use, and asks for a y when one of
    them is not the usual one (whether they are right is for the person to say, not for you). Then it asks: a browser sign-in when needed, whether to refuse messages that cannot be encrypted, a backup of
-   the account key (a file sealed with a passphrase, or none), and the passkey. On a second computer it compares a safety number and names one command for
-   the first computer. Always show the line the command printed for a terminal, exactly as printed, for when no window is in sight.
+   the account key (a file sealed with a passphrase, or none), and the passkey. On a second computer it compares a safety number and says to run this
+   setup again on the first computer. There the window shows the computer that waits, and the person types the safety number from that computer's window:
+   never type it, read it out or ask for it here. Always show the line the command printed for a terminal, exactly as printed, for when no window is in sight.
 6. Wait until the person says that it is finished. Do not start it again meanwhile.
 7. Then check, and trust only what these print:
    - `"${CLAUDE_PLUGIN_ROOT}/bin/halyardline-win32-x64.exe" status`
